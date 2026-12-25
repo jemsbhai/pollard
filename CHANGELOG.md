@@ -6,6 +6,8 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-24
+
 ### Added
 
 - Add the optional `pollard-mcp` stdio server with governed upstream calls,

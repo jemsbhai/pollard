@@ -1,12 +1,11 @@
 # Pollard MCP server
 
 The `pollard-mcp` command exposes governed upstream tool calls and stored-run
-inspection to an MCP host over stdio. It is available from the checkout and is
-not included in the published Python 1.6.2 wheel. Install the checkout with its
-optional MCP dependency:
+inspection to an MCP host over stdio. It ships in the published Python 1.7.0
+wheel. Install it with its optional MCP dependency:
 
 ```sh
-python -m pip install -e ".[mcp]"
+python -m pip install "pollard[mcp]"
 pollard-mcp --self-test
 ```
 

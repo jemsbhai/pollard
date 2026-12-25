@@ -7,7 +7,7 @@ from importlib import import_module
 from types import ModuleType
 from typing import TYPE_CHECKING, Any
 
-__version__ = "1.6.2"
+__version__ = "1.7.0"
 
 if TYPE_CHECKING:
     from .aio import AsyncRun, AsyncRuntime
