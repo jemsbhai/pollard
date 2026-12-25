@@ -1,5 +1,7 @@
 # pollard
 
+<!-- mcp-name: io.github.jemsbhai/pollard -->
+
 Governed execution trees for AI agents: budget it, gate it, replay it.
 
 Native Node.js/TypeScript and Rust packages use the name `pollardai` and have

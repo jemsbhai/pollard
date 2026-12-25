@@ -6,12 +6,12 @@
     "url": "https://github.com/jemsbhai/pollard",
     "source": "github"
   },
-  "version": "1.7.0",
+  "version": "1.7.1",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "pollard",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "runtimeHint": "uvx",
       "runtimeArguments": [
         {
