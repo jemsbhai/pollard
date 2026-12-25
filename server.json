@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jemsbhai/pollard",
+  "description": "Governed execution for AI agents: budgeted, gated, replayable MCP calls and run inspection.",
+  "repository": {
+    "url": "https://github.com/jemsbhai/pollard",
+    "source": "github"
+  },
+  "version": "1.7.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "pollard",
+      "version": "1.7.0",
+      "runtimeHint": "uvx",
+      "runtimeArguments": [
+        {
+          "type": "named",
+          "name": "--from",
+          "value": "pollard[mcp]"
+        },
+        {
+          "type": "positional",
+          "value": "pollard-mcp"
+        }
+      ],
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
